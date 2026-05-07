@@ -1,0 +1,7 @@
+services:
+  mqtt_service:
+    build: .
+    container_name: mqtt_minuso_container
+    env_file:
+      - .env
+    restart: always
